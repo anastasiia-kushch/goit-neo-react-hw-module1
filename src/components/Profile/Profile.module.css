@@ -1,0 +1,55 @@
+.container {
+  font-family: "Inter", sans-serif;
+  width: 200px;
+  padding-top: 20px;
+  border: 2px solid rgb(0, 0, 0);
+  border-radius: 10px;
+  background-color: rgb(249, 249, 249);
+  overflow: hidden;
+}
+
+.mainInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.avatar {
+  background-color: rgb(44, 44, 44);
+  border-radius: 50%;
+}
+
+.name {
+  font-weight: 700;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.grayText {
+  color: rgb(128, 128, 128);
+  font-size: 14px;
+}
+
+.statsList {
+  display: flex;
+  border-top: 2px solid rgb(128, 128, 128);
+  background-color: rgb(203, 203, 203);
+}
+.statsItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  font-size: 14px;
+  padding: 6px;
+}
+
+.statsItem:not(:last-child) {
+  border-right: 2px solid rgb(128, 128, 128);
+}
+
+.statsItem span:nth-of-type(2) {
+  font-weight: 700;
+}

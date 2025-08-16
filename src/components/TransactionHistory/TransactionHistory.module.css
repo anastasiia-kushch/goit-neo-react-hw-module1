@@ -1,0 +1,40 @@
+.table {
+  font-family: "Montserrat", sans-serif;
+  width: 100%;
+  margin-bottom: 20px;
+  border: 2px rgb(0, 0, 0) solid;
+  border-collapse: collapse;
+  margin-top: 32px;
+  width: 450px;
+}
+
+.th {
+  font-weight: bold;
+  padding: 4px;
+  background: rgb(40, 40, 40);
+  border: 1px solid rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.td {
+  border: 2px solid rgb(0, 0, 0);
+  padding: 6px 48px;
+}
+
+.tr {
+  color: rgb(0, 0, 0);
+}
+
+.tr:nth-child(odd) {
+  background: rgb(227, 227, 227);
+}
+
+.tr:nth-child(even) {
+  background: rgb(172, 172, 172);
+}
+
+.type {
+  text-transform: capitalize;
+}
